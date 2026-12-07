@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Allyson</h1>
+<h1 align="center">I'm Allyson Santos</h1>
 <h3 align="center">🎓 High School Graduate & Aspiring FullStack Developer</h3>
 
 <p align="center">
