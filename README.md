@@ -13,7 +13,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **I just graduated high school!** A new chapter starts now — and I'm building it in code.  
+- 🎓 **I just graduated high school!** A new chapter starts now and I'm building it in code.  
 - 💡 I enjoy discovering new technologies, building projects, and challenging myself to grow as a developer.  
 - 🌱 My goal is to keep improving and explore more areas in the tech world, from web development to cloud computing and AI agents.  
 - 🙌 Thanks for visiting my profile!
