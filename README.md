@@ -1,6 +1,14 @@
 <h1 align="center">Hi 👋, I'm Allyson</h1>
 <h3 align="center">High School Student & Aspiring FullStack Developer</h3>
 
+<p align="center">
+  <a href="https://www.instagram.com/allyssntos" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://x.com/Llyzzzzzz" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://www.linkedin.com/in/allyson-santos-a460b3373" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.tiktok.com/@allydvp" target="_blank"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/></a>
+  <img src="https://img.shields.io/badge/Discord-allyxzs-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord allyxzs"/>
+</p>
+
 ---
 
 ### 👨‍💻 About Me
@@ -27,6 +35,18 @@
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VSCode"/>
   <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+</p>
+
+---
+
+### 🌐 Connect with me
+
+<p align="center">
+  <a href="https://www.instagram.com/allyssntos" target="_blank"><img src="https://img.shields.io/badge/Instagram-@allyssntos-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @allyssntos"/></a>
+  <a href="https://x.com/Llyzzzzzz" target="_blank"><img src="https://img.shields.io/badge/X-@Llyzzzzzz-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @Llyzzzzzz"/></a>
+  <a href="https://www.linkedin.com/in/allyson-santos-a460b3373" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Allyson_Santos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Allyson Santos"/></a>
+  <a href="https://www.tiktok.com/@allydvp" target="_blank"><img src="https://img.shields.io/badge/TikTok-@allydvp-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok @allydvp"/></a>
+  <img src="https://img.shields.io/badge/Discord-allyxzs-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord allyxzs"/>
 </p>
 
 ---
