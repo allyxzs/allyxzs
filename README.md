@@ -14,27 +14,9 @@
 ### 👨‍💻 About Me
 
 - 🎓 **I just graduated high school!** A new chapter starts now — and I'm building it in code.  
-- 🚀 I'm a student at **42**, where I learn by building real projects, peer to peer.  
-- 🤖 I'm the creator of the **ARA** ecosystem — a family of personal AI agents that organize routines, code, studies, F1 and football.  
-- 🎮 I'm also building **Lia Adventure: Elarien Chronicles**, a pixel-art adventure game, from my own sprites and maps.  
 - 💡 I enjoy discovering new technologies, building projects, and challenging myself to grow as a developer.  
 - 🌱 My goal is to keep improving and explore more areas in the tech world, from web development to cloud computing and AI agents.  
 - 🙌 Thanks for visiting my profile!
-
----
-
-### 🚀 Featured Projects
-
-| Project | What it is |
-|---|---|
-| [ARA 34](https://github.com/allyxzs/ara34) | My personal AI agent for a 42 student's routine — tasks, study plan, habits, F1 & football, with a chat agent |
-| [ARA OS](https://github.com/allyxzs/ARAOS) | AI that analyzes system performance in graphs |
-| [Lia Adventure](https://github.com/allyxzs/lia-adventure) | A 2D pixel-art adventure game in HTML, built from my own sprites |
-| [Stanza Agent](https://github.com/allyxzs/stanza-agent) | Intelligent document agent for ARA OS 12 |
-| [LeakGuard](https://github.com/allyxzs/leakguard) | Security tool written in Go |
-| [PriceWatch](https://github.com/allyxzs/pricewatch) | Price tracking, built with TypeScript |
-
-> ✨ 100+ public repositories — from AI agents and developer tools to games and experiments in many languages.
 
 ---
 
