@@ -59,18 +59,6 @@
 
 ---
 
-### 🌐 Connect with me
-
-<p align="center">
-  <a href="https://www.instagram.com/allyssntos" target="_blank"><img src="https://img.shields.io/badge/Instagram-@allyssntos-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @allyssntos"/></a>
-  <a href="https://x.com/Llyzzzzzz" target="_blank"><img src="https://img.shields.io/badge/X-@Llyzzzzzz-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @Llyzzzzzz"/></a>
-  <a href="https://www.linkedin.com/in/allyson-santos-a460b3373" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Allyson_Santos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Allyson Santos"/></a>
-  <a href="https://www.tiktok.com/@allydvp" target="_blank"><img src="https://img.shields.io/badge/TikTok-@allydvp-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok @allydvp"/></a>
-  <img src="https://img.shields.io/badge/Discord-allyxzs-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord allyxzs"/>
-</p>
-
----
-
 ### 📊 GitHub Stats
 <p align="center">
   <img
