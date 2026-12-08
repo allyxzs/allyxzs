@@ -6,7 +6,7 @@
   <a href="https://x.com/Llyzzzzzz" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <a href="https://www.linkedin.com/in/allyson-santos-a460b3373" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.tiktok.com/@allydvp" target="_blank"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/></a>
-  <img src="https://img.shields.io/badge/Discord-allyxzs-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord allyxzs"/>
+  <img src="assets/discord-badge.svg" alt="Discord allyxzs"/>
 </p>
 
 ---
