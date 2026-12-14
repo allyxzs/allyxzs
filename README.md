@@ -22,7 +22,7 @@
 
 ### ✳️ My Portfolio
 
-A walk through fourteen of my projects — from AI agents and astronomy to a pixel-art school adventure — opening with a line sculpture drawn in Canvas (238 circles on a 3D curve) that shifts perspective as you move the pointer and rotates as you scroll. Each project wears its own illustrated cover; filter by category, search by name, or switch to the compact list. Built with HTML, CSS, JavaScript and GSAP, no build step.
+A walk through twenty-six of my projects — from AI agents and astronomy to a pixel-art school adventure — opening with a line sculpture drawn in Canvas (238 circles on a 3D curve) that shifts perspective as you move the pointer and rotates as you scroll. Each project wears its own illustrated cover; filter by category, search by name, or switch to the compact list. Built with HTML, CSS, JavaScript and GSAP, no build step.
 
 <p align="center">
   <a href="https://github.com/allyxzs/portfolio"><img src="assets/portfolio-home.png" alt="Portfolio home page with the allyxzs wordmark and the toroidal line sculpture" width="100%"/></a>
