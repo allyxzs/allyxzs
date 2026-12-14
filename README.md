@@ -20,7 +20,7 @@
 
 ---
 
-### ✳️ allyxzs. — my portfolio
+### ✳️ My Portfolio
 
 A walk through six of my projects — from AI agents to a pixel-art school adventure — opening with a line sculpture drawn in Canvas (238 circles on a 3D curve) that shifts perspective as you move the pointer and rotates as you scroll. Built with HTML, CSS, JavaScript and GSAP, no build step.
 
@@ -40,7 +40,7 @@ A walk through six of my projects — from AI agents to a pixel-art school adven
 </table>
 
 <p align="center">
-  <a href="https://github.com/allyxzs/portfolio"><img src="https://img.shields.io/badge/Explore_the_portfolio-FF4D00?style=for-the-badge&logo=github&logoColor=white" alt="Explore the portfolio"/></a>
+  <a href="https://allyxzs.github.io/portfolio/"><img src="https://img.shields.io/badge/Explore_the_portfolio-FF4D00?style=for-the-badge&logo=github&logoColor=white" alt="Explore the portfolio"/></a>
 </p>
 
 ---
