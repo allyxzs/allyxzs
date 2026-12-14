@@ -20,6 +20,31 @@
 
 ---
 
+### ✳️ allyxzs. — my portfolio
+
+A walk through six of my projects — from AI agents to a pixel-art school adventure — opening with a line sculpture drawn in Canvas (238 circles on a 3D curve) that shifts perspective as you move the pointer and rotates as you scroll. Built with HTML, CSS, JavaScript and GSAP, no build step.
+
+<p align="center">
+  <a href="https://github.com/allyxzs/portfolio"><img src="assets/portfolio-home.png" alt="Portfolio home page with the allyxzs wordmark and the toroidal line sculpture" width="100%"/></a>
+</p>
+
+<table>
+  <tr>
+    <td width="68%"><a href="https://github.com/allyxzs/portfolio"><img src="assets/portfolio-projetos.png" alt="Project selection with filters for agents, tools and games" width="100%"/></a></td>
+    <td width="32%"><a href="https://github.com/allyxzs/portfolio"><img src="assets/portfolio-mobile.png" alt="Portfolio home page on a phone screen" width="100%"/></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>01 / Seleção — agents, tools &amp; games, filterable</sub></td>
+    <td align="center"><sub>Same sculpture, pocket-sized</sub></td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/allyxzs/portfolio"><img src="https://img.shields.io/badge/Explore_the_portfolio-FF4D00?style=for-the-badge&logo=github&logoColor=white" alt="Explore the portfolio"/></a>
+</p>
+
+---
+
 ### 🛠️ Tech Stack
 
 **Languages I build with**
