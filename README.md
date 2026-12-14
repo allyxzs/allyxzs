@@ -22,7 +22,7 @@
 
 ### ✳️ My Portfolio
 
-A walk through six of my projects — from AI agents to a pixel-art school adventure — opening with a line sculpture drawn in Canvas (238 circles on a 3D curve) that shifts perspective as you move the pointer and rotates as you scroll. Built with HTML, CSS, JavaScript and GSAP, no build step.
+A walk through fourteen of my projects — from AI agents and astronomy to a pixel-art school adventure — opening with a line sculpture drawn in Canvas (238 circles on a 3D curve) that shifts perspective as you move the pointer and rotates as you scroll. Each project wears its own illustrated cover; filter by category, search by name, or switch to the compact list. Built with HTML, CSS, JavaScript and GSAP, no build step.
 
 <p align="center">
   <a href="https://github.com/allyxzs/portfolio"><img src="assets/portfolio-home.png" alt="Portfolio home page with the allyxzs wordmark and the toroidal line sculpture" width="100%"/></a>
@@ -30,7 +30,7 @@ A walk through six of my projects — from AI agents to a pixel-art school adven
 
 <table>
   <tr>
-    <td width="68%"><a href="https://github.com/allyxzs/portfolio"><img src="assets/portfolio-projetos.png" alt="Project selection with filters for agents, tools and games" width="100%"/></a></td>
+    <td width="68%"><a href="https://github.com/allyxzs/portfolio"><img src="assets/portfolio-projetos.png" alt="Project selection with search, category filters and illustrated covers" width="100%"/></a></td>
     <td width="32%"><a href="https://github.com/allyxzs/portfolio"><img src="assets/portfolio-mobile.png" alt="Portfolio home page on a phone screen" width="100%"/></a></td>
   </tr>
   <tr>
