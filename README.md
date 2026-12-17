@@ -22,7 +22,7 @@
 
 ### ✳️ My Portfolio
 
-A walk through twenty-six of my projects — from AI agents and astronomy to a pixel-art school adventure — opening with a line sculpture drawn in Canvas (238 circles on a 3D curve) that shifts perspective as you move the pointer and rotates as you scroll. Each project wears its own illustrated cover; filter by category, search by name, or switch to the compact list. Built with HTML, CSS, JavaScript and GSAP, no build step.
+A walk through thirty-eight of my projects — from AI agents and astronomy to a pixel-art school adventure — opening with a line sculpture drawn in Canvas (238 circles on a 3D curve) that shifts perspective as you move the pointer and rotates as you scroll. Each project wears its own illustrated cover; filter by category, search by name, or switch to the compact list. Now fully bilingual: the whole site speaks English and Portuguese, with a language toggle, saved preference and search that understands both languages. Built with HTML, CSS, JavaScript and GSAP, no build step.
 
 <p align="center">
   <a href="https://github.com/allyxzs/portfolio"><img src="assets/portfolio-home.png" alt="Portfolio home page with the allyxzs wordmark and the toroidal line sculpture" width="100%"/></a>
@@ -34,13 +34,13 @@ A walk through twenty-six of my projects — from AI agents and astronomy to a p
     <td width="32%"><a href="https://github.com/allyxzs/portfolio"><img src="assets/portfolio-mobile.png" alt="Portfolio home page on a phone screen" width="100%"/></a></td>
   </tr>
   <tr>
-    <td align="center"><sub>01 / Seleção — agents, tools &amp; games, filterable</sub></td>
+    <td align="center"><sub>01 / Selection — agents, tools &amp; games, filterable</sub></td>
     <td align="center"><sub>Same sculpture, pocket-sized</sub></td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://allyxzs.github.io/portfolio/"><img src="https://img.shields.io/badge/Explore_the_portfolio-FF4D00?style=for-the-badge&logo=github&logoColor=white" alt="Explore the portfolio"/></a>
+  <a href="https://allyxzs.github.io/portfolio/?lang=en"><img src="https://img.shields.io/badge/Explore_the_portfolio-FF4D00?style=for-the-badge&logo=github&logoColor=white" alt="Explore the portfolio"/></a>
 </p>
 
 ---
