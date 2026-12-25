@@ -87,11 +87,11 @@ A walk through thirty-eight of my projects — from AI agents and astronomy to a
 ### 📊 GitHub Stats
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=allyxzs&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true&amp;cache_seconds=1800&amp;theme=tokyonight"
+    src="https://github-stats-extended.vercel.app/api?username=allyxzs&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true&amp;cache_seconds=1800&amp;theme=tokyonight"
     alt="Allyson's GitHub Stats"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=allyxzs&amp;layout=compact&amp;cache_seconds=1800&amp;theme=tokyonight"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=allyxzs&amp;layout=compact&amp;cache_seconds=1800&amp;theme=tokyonight"
     alt="Top Languages"
   />
 </p>
